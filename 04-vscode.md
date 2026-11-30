@@ -8,6 +8,8 @@ drawings:
   persist: false
 ---
 
+# vscode setup
+
 ---
 src: ./pages/3-vscode-setup.md
 ---

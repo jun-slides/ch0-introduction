@@ -1,11 +1,4 @@
 ---
-layout: quote
----
-
-# vscode setup
-
-
----
 layout: center
 ---
 

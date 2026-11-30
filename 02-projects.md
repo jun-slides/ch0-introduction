@@ -8,6 +8,7 @@ drawings:
   persist: false
 ---
 
+# Projects
 
 ---
 src: ./pages/projects.md

@@ -2,13 +2,6 @@
 layout: center
 ---
 
-# Trinket setup
-
-
----
-layout: center
----
-
 # Step 1
 
 <img src="./images/trinket-setup/1.jpg" class="h-120 rounded shadow" />
