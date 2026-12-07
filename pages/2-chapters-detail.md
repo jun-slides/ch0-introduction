@@ -7,6 +7,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🌱 Section 1: Foundations
@@ -29,6 +30,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🌱 Section 1: Foundations
@@ -52,6 +54,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🌱 Section 1: Foundations
@@ -70,6 +73,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🌱 Section 1: Foundations
@@ -92,6 +96,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🔁 Section 2: Collections and Loops
@@ -112,6 +117,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🔁 Section 2: Collections and Loops
@@ -132,6 +138,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🔁 Section 2: Collections and Loops
@@ -151,6 +158,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🧰 Section 3: Functions and Data
@@ -172,6 +180,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🧰 Section 3: Functions and Data
@@ -192,6 +201,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🧰 Section 3: Functions and Data
@@ -203,6 +213,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🚀 Section 4: Real-World Skills
@@ -222,6 +233,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🚀 Section 4: Real-World Skills
@@ -241,6 +253,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 #### 🚀 Section 4: Real-World Skills

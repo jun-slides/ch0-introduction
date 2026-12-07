@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Modules
@@ -16,6 +17,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 
@@ -34,6 +36,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # <span class="emoji">🔁</span> Section 2: Collections and Loops
@@ -50,6 +53,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # <span class="emoji">🧰</span> Section 3: Functions and Data
@@ -66,6 +70,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # <span class="emoji">🚀</span> Section 4: Real-World Skills
